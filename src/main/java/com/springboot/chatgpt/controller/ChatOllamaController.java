@@ -4,10 +4,7 @@ import com.springboot.chatgpt.dto.chatgpt.PromptRequest;
 import com.springboot.chatgpt.service.ChatOllamaService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 /**
  * ChatGPTController.
@@ -19,6 +16,7 @@ import org.springframework.web.bind.annotation.RestController;
  * @version 30/11/2025 - 11:08
  * @since 1.17
  */
+@CrossOrigin(origins = "*")
 @RestController
 @RequestMapping("/api/v1/chatollama")
 @RequiredArgsConstructor
